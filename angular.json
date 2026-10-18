@@ -108,5 +108,8 @@
       }
     }
   },
-  "defaultProject": "me"
+  "defaultProject": "me",
+  "cli": {
+    "analytics": false
+  }
 }
