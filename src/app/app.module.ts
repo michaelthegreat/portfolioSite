@@ -11,6 +11,8 @@ import { AppComponent } from './app.component';
 import { ContactModule } from './contact/contact.module';
 import { NgrxStoreModule } from './ngrx-store.module';
 import { SharedModule } from './shared/shared.module';
+import { ApolloModule } from 'apollo-angular';
+
 @NgModule({
   declarations: [AppComponent],
 
@@ -24,7 +26,8 @@ import { SharedModule } from './shared/shared.module';
     AppRoutingModule,
     HomeModule,
     BrowserAnimationsModule,
-    NgrxStoreModule
+    NgrxStoreModule,
+    ApolloModule
   ],
   bootstrap: [AppComponent],
   schemas: [CUSTOM_ELEMENTS_SCHEMA],

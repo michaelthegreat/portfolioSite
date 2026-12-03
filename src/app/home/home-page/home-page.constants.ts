@@ -2,6 +2,49 @@ import { IPortfolioItem, IWorkExperienceItem } from "./home-page.interfaces";
 import { environment } from '@environment';
 
 export const WorkExperienceItems: IWorkExperienceItem[] = [
+    {
+    companyName: "Perficient Inc",
+    position: "Senior Technical Consultant",
+    description: `
+      Designed, built and tested features for a customer-facing member portal with over three million active users.
+      Gained specialized knowledge of the health insurance industry and used that to build secure, HIPAA compliant
+      features and infastructure that complies with New York state and federal regulations. Used Cursor AI to automate
+      program development, testing and data retrieval.
+    `,
+    image: `${environment.endpoints.imageHost}companyLogos/nbcu-logo.jpg`,
+    dateStarted: "July 2025",
+    dateEnded: "Present",
+    skills: [
+      "Python",
+      "React",
+      "AWS",
+      "Health Insurance",
+      "Cursor"
+    ],
+  },
+    {
+    companyName: "Creative Global Consulting",
+    position: "Python/nextJS Developer",
+    description: `
+      Built secure, event driven microservices in python django using an asynchronous kafka queue to handle mutations and logs.
+Configured aws services for email, file uploads and REST APIS. Built REST APIs for accessing and changing data and frontend featuers with next.JS.
+Built out business process flows to assign tasks to users based on role and capacity
+    `,
+    image: `${environment.endpoints.imageHost}companyLogos/nbcu-logo.jpg`,
+    dateStarted: "Jan 2024",
+    dateEnded: "July 2025",
+    skills: [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "Amazon Webservices",
+      "FastApi",
+      "Kafka",
+      "Redis",
+      "celery",
+      "next.js"
+    ],
+  },
   {
     companyName: "Roadrunner Recycling",
     position: "Senior Software Engineer",
@@ -12,7 +55,7 @@ export const WorkExperienceItems: IWorkExperienceItem[] = [
     `,
     image: `${environment.endpoints.imageHost}companyLogos/nbcu-logo.jpg`,
     dateStarted: "May 2022",
-    dateEnded: "Present",
+    dateEnded: "Jan 2024",
     skills: [
       "React",
       "Ruby on Rails",
@@ -136,16 +179,16 @@ export const WorkExperienceItems: IWorkExperienceItem[] = [
       "MariaDB",
     ],
   },
-  {
-    companyName: "Draper Laboratories",
-    position: "Junior Java Developer",
-    description:
-      "Developed a Java Swing graphical user interface that allowed people to annotate images. Built for the Department of Defense. The project used an image processing tool call Processing  for the annotation and OpenCV to do simple analysis such as edge detection.",
-    image: `${environment.endpoints.imageHost}companyLogos/draper-laboratory-logo.png`,
-    dateStarted: "Mar 2015",
-    dateEnded: "May 2015",
-    skills: ["Java", "OpenCV", "Processing"],
-  },
+  // {
+  //   companyName: "Draper Laboratories",
+  //   position: "Junior Java Developer",
+  //   description:
+  //     "Developed a Java Swing graphical user interface that allowed people to annotate images. Built for the Department of Defense. The project used an image processing tool call Processing  for the annotation and OpenCV to do simple analysis such as edge detection.",
+  //   image: `${environment.endpoints.imageHost}companyLogos/draper-laboratory-logo.png`,
+  //   dateStarted: "Mar 2015",
+  //   dateEnded: "May 2015",
+  //   skills: ["Java", "OpenCV", "Processing"],
+  // },
 ];
 
 export const PortfolioItems: IPortfolioItem[] = [
@@ -156,28 +199,28 @@ export const PortfolioItems: IPortfolioItem[] = [
     url: "https://github.com/michaelthegreat/portfolioSite",
     skills: ["Angular", "graphql", "AWS serverless application development"]
   },
-  // {
-  //   title: "Personalized Views for data grids",
-  //   description:
-  //     "The recording shows personalized views for data grids and an export. I worked full stack on these features.",
-  //   image: `${environment.endpoints.imageHost}QN3.gif`,
-  //   skills: ["Angular", "ag grid", "DynamoDb", "javascript / typescript", "AWS Lambda"]
-  // },
   {
-    title: "michaelsart.wemerch.com",
+    title: "Personalized Views for data grids",
+    description:
+      "The recording shows personalized views for data grids and an export. I worked full stack on these features.",
+    image: `${environment.endpoints.imageHost}QN3.gif`,
+    skills: ["Angular", "ag grid", "DynamoDb", "javascript / typescript", "AWS Lambda"]
+  },
+  {
+    title: "wemerch.me",
     description:
       "An e-commerce website built to sell drawings and practice making serverless websites on AWS. The backend is a node.js graphql server, the user facing site is written in Angular and the admin portal is written in React. It has seamless integration with external services and third party APIs – the Square SDK. The terraform infrastructure is open source",
     image: `${environment.endpoints.imageHost}wemerch.gif`,
-    url: 'https://michaelsart.wemerch.com',
+    url: 'https://wemerch.me',
     skills: ["Angular", "ag grid", "react", "node.js", "Express / typescript", "AWS Lambda", "Serverless Framework", "AWS Simple Email Service", "PostgreSQL", "graphql"]
   },
-  // {
-  //   title: "Searchable Data grid UI with column filters and export",
-  //   description:
-  //     "The recording shows a searchable data grid with column filters and an export.  This app supported data exports up to 1 million records (which is the maximum file size for CSV files)",
-  //   skills: ["Angular", "ag grid", "PostgreSQL", "javascript / typescript",  "AWS Lambda"],
-  //   image: `${environment.endpoints.imageHost}PIP3.gif`,
-  // },
+  {
+    title: "Searchable Data grid UI with column filters and export",
+    description:
+      "The recording shows a searchable data grid with column filters and an export.  This app supported data exports up to 1 million records (which is the maximum file size for CSV files)",
+    skills: ["Angular", "ag grid", "PostgreSQL", "javascript / typescript",  "AWS Lambda"],
+    image: `${environment.endpoints.imageHost}PIP3.gif`,
+  },
   {
     title: "Lucky Fish",
     description:
