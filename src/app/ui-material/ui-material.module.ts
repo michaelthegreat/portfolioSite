@@ -1,7 +1,6 @@
 import { STEPPER_GLOBAL_OPTIONS } from '@angular/cdk/stepper';
 import { CommonModule } from '@angular/common';
 import { ModuleWithProviders, NgModule } from '@angular/core';
-import { FlexLayoutModule } from '@angular/flex-layout';
 import { MatAutocompleteModule } from '@angular/material/autocomplete';
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
@@ -59,7 +58,6 @@ const materialModules = [
     MatTableModule,
     MatTabsModule,
     MatToolbarModule,
-    FlexLayoutModule,
     MatStepperModule
 ];
 

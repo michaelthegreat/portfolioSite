@@ -24,9 +24,9 @@
         >
           <mat-label>Message</mat-label>
           <textarea formControlName="message" matInput></textarea>
-          <mat-hint align="end">
-            {{ contactForm.getRawValue().message?.length || 0 }}/1024</mat-hint
-          >
+          <!-- <mat-hint align="end">
+            {{ contactForm.getValue().message?.length || 0 }}/1024</mat-hint
+          > -->
           <mat-error *ngIf="isErrorShown('email')"
             >Message is required</mat-error
           >

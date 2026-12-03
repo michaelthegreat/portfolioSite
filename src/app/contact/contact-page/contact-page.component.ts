@@ -18,7 +18,7 @@ export class ContactPageComponent implements OnInit {
     if (this.contactForm.valid) {
       if (this.resolvedCaptcha) {
         const form = this.contactForm.getRawValue();
-        this.facade.sendContactRequestForm(form.name, form.email, form.message)
+        this.facade.sendContactRequestForm(form.name || "", form.email || "", form.message || "")
       }    else {
         alert('please resolve the captcha')
       }
@@ -27,7 +27,7 @@ export class ContactPageComponent implements OnInit {
     }
 
   }
-  public resolved(captchaResponse: string) {
+  public resolved(captchaResponse: string | null) {
     console.log(`Resolved captcha with response: ${captchaResponse}`); // Write your logic here about once human verified what action you want to perform
     this.resolvedCaptcha = true;
   }
